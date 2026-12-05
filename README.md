@@ -50,7 +50,8 @@ The selected image represents a beautiful sunset over a mountain landscape.
 
 An image showing a sunset behind mountains with a river flowing in the foreground and trees surrounding the landscape.
 
-![Basic Image](sunset_mountain.png)
+<img width="1146" height="647" alt="image" src="https://github.com/user-attachments/assets/03fe35af-4bf1-4fa2-beb0-9be908033a64" />
+
 
 ## Step 3: Refine the Prompt with More Details
 
