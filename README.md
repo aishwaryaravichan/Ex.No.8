@@ -1,23 +1,21 @@
 
 # EXP 8: Image Analysis and Prompt Refinement for AI Image Generation
 **Date**:5.12.26
-**Register Number**:212225040013
-## Aim
 
+**Register Number**:212225040013
+
+## Aim
 To examine an image, create basic and refined prompts, and generate images using AI image generation tools. The generated images are analyzed based on image quality, accuracy, colour, lighting, composition, and similarity to the expected output.
 
 ## AI Tools Required
-
 1. ChatGPT
 2. DALL·E
 3. Microsoft Designer
 
 ## Experiment Overview
-
 In this experiment, an image is examined to identify its objects, colours, lighting, composition, and visual style. A basic prompt is created first and then refined by adding more details. The prompts are used in an AI image generation tool to generate images. The generated results are observed and evaluated.
 
 ## Step 1: Examine the Given Image
-
 ### Image Description
 
 The selected image represents a beautiful sunset over a mountain landscape.
